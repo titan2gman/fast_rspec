@@ -5,6 +5,8 @@ require 'fileutils'
 require 'open3'
 require 'tmpdir'
 
+
+
 class DevScriptFixtureTest < Bootstrap::Test
   private
 
